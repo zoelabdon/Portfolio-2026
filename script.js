@@ -26,10 +26,10 @@ document.querySelectorAll('[data-resume-link]').forEach(link => {
     if (link.dataset.ready === 'true') return;
     event.preventDefault();
     const status = document.getElementById('resume-status');
-    if (status) status.textContent = 'Preparing your résumé…';
+    if (status) status.textContent = 'Preparing your resume…';
     const resumePath = document.body.classList.contains('case-page') ? '../assets/Zoe-Labdon-Resume.pdf.b64' : 'assets/Zoe-Labdon-Resume.pdf.b64';
     fetch(resumePath)
-      .then(response => { if (!response.ok) throw new Error('Résumé file unavailable'); return response.text(); })
+      .then(response => { if (!response.ok) throw new Error('Resume file unavailable'); return response.text(); })
       .then(encoded => {
         const binary = atob(encoded.trim());
         const bytes = new Uint8Array(binary.length);
@@ -40,10 +40,10 @@ document.querySelectorAll('[data-resume-link]').forEach(link => {
         download.download = 'Zoe-Labdon-Resume.pdf';
         document.body.append(download); download.click(); download.remove();
         URL.revokeObjectURL(download.href);
-        if (status) status.textContent = 'Résumé downloaded.';
+        if (status) status.textContent = 'Resume downloaded.';
       })
       .catch(() => {
-        if (status) status.textContent = 'Résumé download is not ready yet. Please email Zoe for a copy.';
+        if (status) status.textContent = 'Resume download is not ready yet. Please email Zoe for a copy.';
       });
   });
 });
