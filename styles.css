@@ -35,3 +35,9 @@
 .campaign-moodboard{width:100%;min-width:0;grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:850px){.campaign-design-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.campaign-design-grid{grid-template-columns:minmax(0,1fr)}.campaign-moodboard{width:100%;min-width:0}}
+
+/* Consistent, high-contrast cards inside the dark strategy and casting sections. */
+.campaign-section.is-dark .campaign-stat,.campaign-section.is-dark .campaign-panel,.campaign-section.is-dark .creator-card{background:#f7f3ed;color:#211e1b;border-color:#d8d0c6}
+.campaign-section.is-dark .campaign-stat b,.campaign-section.is-dark .campaign-panel h3,.campaign-section.is-dark .creator-card h3{color:#211e1b}
+.campaign-section.is-dark .campaign-stat span,.campaign-section.is-dark .campaign-panel .tiny-label,.campaign-section.is-dark .creator-card>span{color:#a63848}
+.campaign-section.is-dark .campaign-panel p,.campaign-section.is-dark .campaign-panel li,.campaign-section.is-dark .creator-card p,.campaign-section.is-dark .creator-card li{color:#625b54}
