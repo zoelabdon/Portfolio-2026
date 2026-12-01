@@ -27,7 +27,8 @@ document.querySelectorAll('[data-resume-link]').forEach(link => {
     event.preventDefault();
     const status = document.getElementById('resume-status');
     if (status) status.textContent = 'Preparing your résumé…';
-    fetch('assets/Zoe-Labdon-Resume.pdf.b64')
+    const resumePath = document.body.classList.contains('case-page') ? '../assets/Zoe-Labdon-Resume.pdf.b64' : 'assets/Zoe-Labdon-Resume.pdf.b64';
+    fetch(resumePath)
       .then(response => { if (!response.ok) throw new Error('Résumé file unavailable'); return response.text(); })
       .then(encoded => {
         const binary = atob(encoded.trim());
