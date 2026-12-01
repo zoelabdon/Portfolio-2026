@@ -27,3 +27,11 @@
 @media(max-width:600px){.campaign-page .campaign-nav{top:70px;gap:16px;padding:11px 18px;font-size:8px}.campaign-hero{padding:48px 0}.campaign-hero-art{min-height:390px}.hero-art-orb{width:240px;height:240px}.hero-art-product{left:52%;height:260px;width:105px}.campaign-hero-meta{grid-template-columns:1fr;gap:10px}.campaign-section{padding:68px 0}.campaign-two-col,.creator-grid,.campaign-audience-cards,.creator-screening,.asset-grid,.timeline-grid,.measure-grid{grid-template-columns:1fr}.asset-card.wide{grid-column:auto}.story-set{gap:5px;padding:10px}.story-frame{padding:8px}.story-frame h4{font-size:14px}.tiktok-board{grid-template-columns:1fr}.tiktok-visual{max-height:390px}.deliverable-table{display:block;overflow-x:auto}.campaign-footer{flex-direction:column}.campaign-preview-art{height:330px}.campaign-design-grid{grid-template-columns:1fr}.campaign-moodboard{min-height:330px}}
 
 .campaign-budget-line{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-top:18px;padding:20px;background:#242522;color:#f5f1eb}.campaign-budget-line span{flex-basis:100%;font:8px var(--mono);letter-spacing:.1em;color:#e6a590}.campaign-budget-line b{border:1px solid #ffffff38;padding:8px 10px;font:9px var(--mono);letter-spacing:.04em}.campaign-budget-line p{flex-basis:100%;max-width:760px;margin:5px 0 0;font-size:11px;color:#d0c8be}
+
+/* Keep editorial mockups inside the mobile canvas while preserving scrollable section navigation. */
+.campaign-page{overflow-x:clip}
+.campaign-design-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);min-width:0}
+.campaign-design-grid>*{min-width:0}
+.campaign-moodboard{width:100%;min-width:0;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:850px){.campaign-design-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.campaign-design-grid{grid-template-columns:minmax(0,1fr)}.campaign-moodboard{width:100%;min-width:0}}
