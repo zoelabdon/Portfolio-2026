@@ -17,7 +17,7 @@ Open `http://localhost:8000` in a browser. Stop the server with `Ctrl+C`.
 - Edit the homepage, experience, skills, and contact copy in `index.html`.
 - Edit the Cape Cod and R1DE case studies in `projects/cape-cod.html` and `projects/r1de.html`.
 - Keep the PR section as coursework and strategy until the hypothetical campaign is developed. The existing page intentionally contains no invented client or campaign.
-- The supplied R1DE video is stored at the repository root as `copy_29403905-6C7C-47D9-9CBC-3ECC79FA04DC.mov`; `projects/r1de.html` uses that file.
+- The R1DE video is served from `assets/r1de-campaign.mp4` for browser playback. The original supplied MOV remains at the repository root.
 - The résumé PDF is stored as Base64 text at `assets/Zoe-Labdon-Resume.pdf.b64`; the site decodes it into a downloadable PDF on click. Replace that file when the résumé changes.
 - Cape Cod Instagram cards link to the original public posts. The displayed likes are a public snapshot reviewed December 1, 2026, and can change.
 - Campaign mockups labeled “Self-initiated concept” are portfolio explorations, not claimed client deliverables.
