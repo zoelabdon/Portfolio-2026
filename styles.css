@@ -41,3 +41,9 @@
 .campaign-section.is-dark .campaign-stat b,.campaign-section.is-dark .campaign-panel h3,.campaign-section.is-dark .creator-card h3{color:#211e1b}
 .campaign-section.is-dark .campaign-stat span,.campaign-section.is-dark .campaign-panel .tiny-label,.campaign-section.is-dark .creator-card>span{color:#a63848}
 .campaign-section.is-dark .campaign-panel p,.campaign-section.is-dark .campaign-panel li,.campaign-section.is-dark .creator-card p,.campaign-section.is-dark .creator-card li{color:#625b54}
+
+/* Restore readable text on light notes nested inside dark sections. */
+.campaign-section.is-dark .campaign-note{background:#f1e8dc;color:#514b45;border-left-color:#a63848}
+.campaign-section.is-dark .campaign-note b{color:#211e1b}
+.campaign-section.is-dark .campaign-note a{color:#8d303f}
+.campaign-section.is-dark .campaign-quote{color:#f0b09c}
